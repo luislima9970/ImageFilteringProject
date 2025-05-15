@@ -10,6 +10,7 @@ set(OLD_GLOB
   "/home/luislima/CLionProjects/projeto-prog-I/src/Command/Blank.cpp"
   "/home/luislima/CLionProjects/projeto-prog-I/src/Command/Open.cpp"
   "/home/luislima/CLionProjects/projeto-prog-I/src/Command/Save.cpp"
+  "/home/luislima/CLionProjects/projeto-prog-I/src/Command/fill.cpp"
   "/home/luislima/CLionProjects/projeto-prog-I/src/Command/h_mirror.cpp"
   "/home/luislima/CLionProjects/projeto-prog-I/src/Command/invert.cpp"
   "/home/luislima/CLionProjects/projeto-prog-I/src/Command/replace.cpp"

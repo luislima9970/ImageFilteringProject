@@ -19,6 +19,7 @@
 #include "Command/v_mirror.h"
 #include "Command/rotate_right.h"
 #include "Command/rotate_left.h"
+#include "Command/fill.h"
 using std::ifstream;
 using std::istream;
 using std::string;
@@ -109,9 +110,16 @@ namespace prog {
         }
 
         if (command_name == "replace") {
-            rgb_value r1, g1, b1, r2, g2, b2;
-            input >> r1 >> g1 >> b1 >> r2 >> g2 >> b2;
-            return new command::replace(r1, g1, b1, r2, g2, b2);
+            Color color1, color2;
+            input >> color1>>color2;
+            return new command::replace(color1, color2);
+
+        }
+        if (command_name == "fill") {
+            int x,y,w,h;
+            Color color1;
+            input >> x>>y>>w>>h>>color1;
+            return new command::fill(x,y,w,h,color1);
 
         }
         *Logger::err() << "Command not recognized: '" + command_name + "'\n";
