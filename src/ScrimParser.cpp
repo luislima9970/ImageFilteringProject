@@ -13,7 +13,7 @@
 #include <cstdlib>
 
 #include "Command/invert.h"
-
+#include "Command/to_gray_scale.h"
 using std::ifstream;
 using std::istream;
 using std::string;
@@ -85,6 +85,9 @@ namespace prog {
         // TODO: implement cases for the new commands
         if (command_name == "invert") {
             return new command::invert();
+        }
+        if (command_name == "to_gray_scale") {
+            return new command::to_gray_scale();
         }
         *Logger::err() << "Command not recognized: '" + command_name + "'\n";
         return nullptr;

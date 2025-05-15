@@ -18,7 +18,7 @@ namespace prog {
 
             Image *apply(Image *img) override;
 
-        }
+        };
     }
 }
 
