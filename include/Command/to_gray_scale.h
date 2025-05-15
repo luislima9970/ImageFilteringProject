@@ -10,13 +10,15 @@
 
 namespace prog {
     namespace command {
-        class Blank : public Command {
+        class to_gray_scale : public Command {
         public:
-            to_gray_scale(int w, int h, Color &fill);
+            to_gray_scale();
 
             ~to_gray_scale();
 
             Image *apply(Image *img) override;
+
+        }
     }
 }
 
