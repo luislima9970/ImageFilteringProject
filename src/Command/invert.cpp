@@ -1,7 +1,7 @@
 //
 // Created by JBispo on 05/04/2025.
 //
-#include "Command/Blank.hpp"
+
 #include "Image.hpp"
 #include "Color.hpp"
 #include "Command/invert.h"
