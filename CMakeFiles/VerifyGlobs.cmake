@@ -14,6 +14,7 @@ set(OLD_GLOB
   "/home/luislima/CLionProjects/projeto-prog-I/src/Command/invert.cpp"
   "/home/luislima/CLionProjects/projeto-prog-I/src/Command/replace.cpp"
   "/home/luislima/CLionProjects/projeto-prog-I/src/Command/rotate_left.cpp"
+  "/home/luislima/CLionProjects/projeto-prog-I/src/Command/rotate_right.cpp"
   "/home/luislima/CLionProjects/projeto-prog-I/src/Command/to_gray_scale.cpp"
   "/home/luislima/CLionProjects/projeto-prog-I/src/Command/v_mirror.cpp"
   "/home/luislima/CLionProjects/projeto-prog-I/src/Image.cpp"
