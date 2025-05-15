@@ -17,6 +17,8 @@
 #include "Command/to_gray_scale.h"
 #include "Command/replace.h"
 #include "Command/v_mirror.h"
+
+#include "Command/rotate_left.h"
 using std::ifstream;
 using std::istream;
 using std::string;
@@ -97,6 +99,9 @@ namespace prog {
         }
         if (command_name == "v_mirror") {
             return new command::v_mirror();
+        }
+        if (command_name == "rotate_left") {
+            return new command::rotate_left();
         }
         if (command_name == "replace") {
             rgb_value r1,b1,g1,r2,b2,g2;
