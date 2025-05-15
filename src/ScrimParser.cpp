@@ -7,11 +7,12 @@
 #include "Command/Save.hpp"
 #include "Command/Open.hpp"
 #include "Logger.hpp"
-
 #include <fstream>
 #include <string>
 #include <vector>
 #include <cstdlib>
+
+#include "Command/invert.h"
 
 using std::ifstream;
 using std::istream;
@@ -82,7 +83,9 @@ namespace prog {
         }
 
         // TODO: implement cases for the new commands
-
+        if (command_name == "invert") {
+            return new command::invert();
+        }
         *Logger::err() << "Command not recognized: '" + command_name + "'\n";
         return nullptr;
     }

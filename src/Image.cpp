@@ -2,6 +2,8 @@
 
 namespace prog {
     Image::Image(int w, int h, const Color &fill) {
+    this -> w = w;
+    this -> h = h;
         pixel.resize(h);
         for (int i = 0;i<h;i++) {
             pixel[i].resize(w,fill);
