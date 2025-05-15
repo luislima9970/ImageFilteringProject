@@ -14,6 +14,7 @@
 
 #include "Command/invert.h"
 #include "Command/to_gray_scale.h"
+#include "Command/replace.h"
 using std::ifstream;
 using std::istream;
 using std::string;
@@ -88,6 +89,11 @@ namespace prog {
         }
         if (command_name == "to_gray_scale") {
             return new command::to_gray_scale();
+        }
+        if (command_name == "replace") {
+            rgb_value r1,b1,g1,r2,b2,g2;
+            input >> r1 >> g1 >> b1 >> r2 >> g2 >> b2;
+            return new command::replace(r1,g1,b1,r2,g2,b2);
         }
         *Logger::err() << "Command not recognized: '" + command_name + "'\n";
         return nullptr;

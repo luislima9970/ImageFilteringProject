@@ -11,6 +11,7 @@ set(OLD_GLOB
   "/home/luislima/CLionProjects/projeto-prog-I/src/Command/Open.cpp"
   "/home/luislima/CLionProjects/projeto-prog-I/src/Command/Save.cpp"
   "/home/luislima/CLionProjects/projeto-prog-I/src/Command/invert.cpp"
+  "/home/luislima/CLionProjects/projeto-prog-I/src/Command/replace.cpp"
   "/home/luislima/CLionProjects/projeto-prog-I/src/Command/to_gray_scale.cpp"
   "/home/luislima/CLionProjects/projeto-prog-I/src/Image.cpp"
   "/home/luislima/CLionProjects/projeto-prog-I/src/Logger.cpp"
