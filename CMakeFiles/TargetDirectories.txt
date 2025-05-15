@@ -1,0 +1,5 @@
+/home/luislima/CLionProjects/projeto-prog-I/CMakeFiles/runscrim.dir
+/home/luislima/CLionProjects/projeto-prog-I/CMakeFiles/tester.dir
+/home/luislima/CLionProjects/projeto-prog-I/CMakeFiles/delivery.dir
+/home/luislima/CLionProjects/projeto-prog-I/CMakeFiles/edit_cache.dir
+/home/luislima/CLionProjects/projeto-prog-I/CMakeFiles/rebuild_cache.dir
