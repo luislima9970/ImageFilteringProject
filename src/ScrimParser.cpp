@@ -20,6 +20,7 @@
 #include "Command/rotate_right.h"
 #include "Command/rotate_left.h"
 #include "Command/fill.h"
+#include "Command/add.h"
 using std::ifstream;
 using std::istream;
 using std::string;
@@ -120,6 +121,14 @@ namespace prog {
             Color color1;
             input >> x>>y>>w>>h>>color1;
             return new command::fill(x,y,w,h,color1);
+
+        }
+        if (command_name == "add") {
+            string filename;
+            Color c1;
+            int x,y;
+            input >> filename>>c1>>x>>y;
+            return new command::add(filename,c1,x,y);
 
         }
         *Logger::err() << "Command not recognized: '" + command_name + "'\n";
