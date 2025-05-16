@@ -21,6 +21,7 @@
 #include "Command/rotate_left.h"
 #include "Command/fill.h"
 #include "Command/add.h"
+#include "Command/slide.h"
 using std::ifstream;
 using std::istream;
 using std::string;
@@ -129,6 +130,13 @@ namespace prog {
             int x,y;
             input >> filename>>c1>>x>>y;
             return new command::add(filename,c1,x,y);
+
+        }
+        if (command_name == "slide") {
+
+            int x,y;
+            input >>x>>y;
+            return new command::slide(x,y);
 
         }
         *Logger::err() << "Command not recognized: '" + command_name + "'\n";
