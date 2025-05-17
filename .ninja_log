@@ -39,3 +39,16 @@
 10	1055	1747276175284993799	CMakeFiles/runscrim.dir/src/Command/Save.cpp.o	88876bbd8d760b8d
 6	347	1747319960980147525	CMakeFiles/tester.dir/src/Command/Open.cpp.o	b328d811dd446a18
 19	990	1747276175293993770	CMakeFiles/runscrim.dir/src/Utils.cpp.o	bc424d3cb58fd766
+1	5	1747475273356693451	/home/luislima/CLionProjects/projeto-prog-I/CMakeFiles/cmake.verify_globs	7d30878bac1b6c19
+1	4	1747475585961736644	/home/luislima/CLionProjects/projeto-prog-I/CMakeFiles/cmake.verify_globs	7d30878bac1b6c19
+5	228	1747475585965736629	CMakeFiles/tester.dir/src/Command/move.cpp.o	9f590384b83548ca
+229	316	1747475586189735803	tester	ae6c4ee657544b85
+1	5	1747475639572535476	/home/luislima/CLionProjects/projeto-prog-I/CMakeFiles/cmake.verify_globs	7d30878bac1b6c19
+7	232	1747475639578535453	CMakeFiles/tester.dir/src/Command/move.cpp.o	9f590384b83548ca
+232	307	1747475639803534595	tester	ae6c4ee657544b85
+1	4	1747475661266452303	/home/luislima/CLionProjects/projeto-prog-I/CMakeFiles/cmake.verify_globs	7d30878bac1b6c19
+6	233	1747475661271452284	CMakeFiles/tester.dir/src/Command/move.cpp.o	9f590384b83548ca
+233	306	1747475661498451408	tester	ae6c4ee657544b85
+1	5	1747475818491826782	/home/luislima/CLionProjects/projeto-prog-I/CMakeFiles/cmake.verify_globs	7d30878bac1b6c19
+6	225	1747475818496826762	CMakeFiles/tester.dir/src/Command/move.cpp.o	9f590384b83548ca
+225	301	1747475818715825868	tester	ae6c4ee657544b85
