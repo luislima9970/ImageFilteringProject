@@ -23,6 +23,7 @@
 #include "Command/add.h"
 #include "Command/slide.h"
 #include "Command/move.h"
+#include "Command/crop.h"
 using std::ifstream;
 using std::istream;
 using std::string;
@@ -144,6 +145,12 @@ namespace prog {
             int x,y;
             input >>x>>y;
             return new command::move(x,y);
+
+        }
+        if (command_name == "crop") {
+            int x,y,w,h;
+            input >>x>>y>>w>>h;;
+            return new command::crop(x,y,w,h);
 
         }
 
