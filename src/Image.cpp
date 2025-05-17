@@ -4,9 +4,9 @@ namespace prog {
     Image::Image(int w, int h, const Color &fill) {
     this -> w = w;
     this -> h = h;
-        pixel.resize(h);
+        imagem.resize(h);
         for (int i = 0;i<h;i++) {
-            pixel[i].resize(w,fill);
+            imagem[i].resize(w,fill);
         }
 
     }
@@ -25,10 +25,10 @@ namespace prog {
 
 
     Color &Image::at(int x, int y) {
-		return pixel[y][x];
+		return imagem[y][x];
     }
 
     const Color &Image::at(int x, int y) const {
-        return pixel[y][x];
+        return imagem[y][x];
     }
 }

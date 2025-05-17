@@ -24,6 +24,7 @@
 #include "Command/slide.h"
 #include "Command/move.h"
 #include "Command/crop.h"
+#include "Command/resize.h"
 using std::ifstream;
 using std::istream;
 using std::string;
@@ -151,6 +152,12 @@ namespace prog {
             int x,y,w,h;
             input >>x>>y>>w>>h;;
             return new command::crop(x,y,w,h);
+
+        }
+        if (command_name == "resize") {
+            int x,y,w,h;
+            input >>x>>y>>w>>h;;
+            return new command::resize(x,y,w,h);
 
         }
 

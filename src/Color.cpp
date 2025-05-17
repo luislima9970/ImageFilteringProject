@@ -28,8 +28,7 @@ namespace prog {
         return b;
     }
 
-    // TODO: remove this DUMMY variable once you have appropriate fields for representing colors.
-    rgb_value DUMMY_rgb_value = 0;
+
 
     rgb_value &Color::red() {
         return r;
