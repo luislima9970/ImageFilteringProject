@@ -25,6 +25,7 @@
 #include "Command/move.h"
 #include "Command/crop.h"
 #include "Command/resize.h"
+#include "Command/scaleup.h"
 using std::ifstream;
 using std::istream;
 using std::string;
@@ -161,7 +162,12 @@ namespace prog {
 
         }
 
+        if (command_name == "scaleup") {
+            int x,y;
+            input >>x>>y;;
+            return new command::scaleup(x,y);
 
+        }
 
         *Logger::err() << "Command not recognized: '" + command_name + "'\n";
         return nullptr;

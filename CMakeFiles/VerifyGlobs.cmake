@@ -20,6 +20,7 @@ set(OLD_GLOB
   "/home/luislima/CLionProjects/projeto-prog-I/src/Command/resize.cpp"
   "/home/luislima/CLionProjects/projeto-prog-I/src/Command/rotate_left.cpp"
   "/home/luislima/CLionProjects/projeto-prog-I/src/Command/rotate_right.cpp"
+  "/home/luislima/CLionProjects/projeto-prog-I/src/Command/scaleup.cpp"
   "/home/luislima/CLionProjects/projeto-prog-I/src/Command/slide.cpp"
   "/home/luislima/CLionProjects/projeto-prog-I/src/Command/to_gray_scale.cpp"
   "/home/luislima/CLionProjects/projeto-prog-I/src/Command/v_mirror.cpp"
