@@ -11,6 +11,7 @@ set(OLD_GLOB
   "/home/luislima/CLionProjects/projeto-prog-I/src/Command/Open.cpp"
   "/home/luislima/CLionProjects/projeto-prog-I/src/Command/Save.cpp"
   "/home/luislima/CLionProjects/projeto-prog-I/src/Command/add.cpp"
+  "/home/luislima/CLionProjects/projeto-prog-I/src/Command/chain.cpp"
   "/home/luislima/CLionProjects/projeto-prog-I/src/Command/crop.cpp"
   "/home/luislima/CLionProjects/projeto-prog-I/src/Command/fill.cpp"
   "/home/luislima/CLionProjects/projeto-prog-I/src/Command/h_mirror.cpp"

@@ -26,6 +26,7 @@
 #include "Command/crop.h"
 #include "Command/resize.h"
 #include "Command/scaleup.h"
+#include "Command/chain.h"
 using std::ifstream;
 using std::istream;
 using std::string;
@@ -166,6 +167,12 @@ namespace prog {
             int x,y;
             input >>x>>y;;
             return new command::scaleup(x,y);
+
+        }
+        if (command_name == "chain") {
+            std::string s;
+            std::vector<Scrim*> scrims;
+            return new command::chain(scrims);
 
         }
 
