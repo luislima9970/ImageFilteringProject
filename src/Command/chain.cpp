@@ -16,10 +16,14 @@ namespace prog {
         Image *chain::apply(Image *img) {
             Image* atual = img;
             for (Scrim *scrim : scrims) {
-                atual = scrim->run(atual);
+                for (Command* c : scrim->getCommands()) {
+                    if (c->name()!="Blank" && c->name()!="Open" && c->name()!="Save") {
+                        atual = c->apply(atual);
+                    }
+                }
+
             }
             return atual;
-
         }
     }
 }

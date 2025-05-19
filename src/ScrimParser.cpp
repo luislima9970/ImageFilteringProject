@@ -172,8 +172,14 @@ namespace prog {
         if (command_name == "chain") {
             std::string s;
             std::vector<Scrim*> scrims;
+            while (input >> s && s!="end") {
+                // turn the string into the scrim itself (string->stream->scrim)
+                std::ifstream file_stream(s);
+                Scrim* novascrim = parseScrim(file_stream);
+                // add to the vector
+                scrims.push_back(novascrim);
+            }
             return new command::chain(scrims);
-
         }
 
         *Logger::err() << "Command not recognized: '" + command_name + "'\n";
