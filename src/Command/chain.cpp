@@ -14,12 +14,11 @@ namespace prog {
             std::vector<std::string> previous; // creates empty vector
             return apply(img, previous);
         }
-        Image* chain::apply(Image *img, std::vector<std::string> previous)
-        {
+        Image* chain::apply(Image *img, std::vector<std::string> previous) {
             Image* atual = img;
 
             for (std::string& scrim: scrims) // iterate over scrim names
-                {
+            {
                 if (std::find(previous.begin(), previous.end(), scrim) != previous.end()) continue; // checks if string is in vector
                 previous.push_back(scrim);
 
@@ -36,10 +35,14 @@ namespace prog {
                     }
                     if (c->name()!="Blank" && c->name()!="Open" && c->name()!="Save") {
                         atual = c->apply(atual); // apply the command normally
+                    }
+
                 }
-                delete scrima;
+            delete scrima;
             }
             return atual;
         }
     }
-}
+    }
+
+
