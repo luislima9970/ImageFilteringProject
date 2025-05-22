@@ -1,0 +1,4 @@
+/snap/clion/341/bin/cmake/linux/x64/bin/cmake -DCMAKE_MAKE_PROGRAM=/snap/clion/341/bin/ninja/linux/x64/ninja -G Ninja -S /home/luislima/Desktop/projeto./projeto-prog-I-luis -B /home/luislima/Desktop/projeto./projeto-prog-I-luis
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/luislima/Desktop/projeto./projeto-prog-I-luis

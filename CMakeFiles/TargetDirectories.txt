@@ -1,0 +1,5 @@
+/home/luislima/Desktop/projeto./projeto-prog-I-luis/CMakeFiles/runscrim.dir
+/home/luislima/Desktop/projeto./projeto-prog-I-luis/CMakeFiles/tester.dir
+/home/luislima/Desktop/projeto./projeto-prog-I-luis/CMakeFiles/delivery.dir
+/home/luislima/Desktop/projeto./projeto-prog-I-luis/CMakeFiles/edit_cache.dir
+/home/luislima/Desktop/projeto./projeto-prog-I-luis/CMakeFiles/rebuild_cache.dir
