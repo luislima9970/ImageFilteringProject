@@ -18,7 +18,6 @@ namespace prog {
             // Dispose of previous image
             delete img;
 
-            // TODO:  fix rootpath
             // img = loadFromPNG("../"+filename);
             img = loadFromPNG(filename);
 

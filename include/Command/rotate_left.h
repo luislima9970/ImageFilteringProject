@@ -1,7 +1,3 @@
-//
-// Created by luislima on 5/15/25.
-//
-
 #ifndef ROTATE_LEFT_H
 #define ROTATE_LEFT_H
 namespace prog {

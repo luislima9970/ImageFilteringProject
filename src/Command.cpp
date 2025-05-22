@@ -19,6 +19,7 @@ namespace prog {
      *
      * @return
      */
+
     std::string Command::toString() const {
         return command_name;
     }

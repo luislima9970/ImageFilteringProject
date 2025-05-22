@@ -10,11 +10,14 @@ namespace prog {
         resize::~resize() {};
 
         Image *resize::apply(Image *img) {
-            Image* ans = new Image(w,h);
+
+            Image* ans = new Image(w,h); // creates a new image with the desired dimensions
+
             for (int i = 0; i < h; i++) {
                 for (int j = 0; j < w; j++) {
 
-                   if(x+j<img->width()&&y+i<img->height()) ans->at(j,i)= img->at(x+j, y+i);
+                    // pixels inside the bounds take values from the old image
+                   if(x+j < img->width() && y+i < img->height()) ans->at(j,i) = img->at(x+j, y+i);
 
                 }
             }

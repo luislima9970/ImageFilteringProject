@@ -20,6 +20,7 @@ namespace prog {
          * @param img
          * @return the image created/transformed by this pipeline
          */
+
         Image *run(Image *img);
 
         /**
@@ -27,6 +28,7 @@ namespace prog {
          *
          * @return the image created by this pipeline
          */
+
         Image *run();
 
         /**
@@ -34,6 +36,7 @@ namespace prog {
          *
          * @return a reference to the commends
          */
+
         std::vector<Command *> getCommands() const;
 
     private:

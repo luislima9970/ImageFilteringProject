@@ -1,7 +1,3 @@
-//
-// Created by luislima on 5/15/25.
-//
-
 #ifndef H_MIRROR_H
 #define H_MIRROR_H
 #include "Command.hpp"

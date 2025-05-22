@@ -1,7 +1,3 @@
-//
-// Created by luislima on 5/18/25.
-//
-
 #ifndef SCALEUP_H
 #define SCALEUP_H
 #include "Command.hpp"
@@ -14,6 +10,7 @@ namespace prog {
             scaleup(int x,int y);
 
             ~scaleup();
+
             /**
              * Scales up the image by integer factors x (horizontal) and y (vertical).
              * Each pixel expands into a block of size x by y pixels.

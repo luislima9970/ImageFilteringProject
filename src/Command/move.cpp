@@ -1,6 +1,3 @@
-//
-// Created by luislima on 5/16/25.
-//
 #include "Command/move.h"
 
 #include "PNG.hpp"
@@ -15,10 +12,13 @@ namespace prog {
 
         Image *move::apply(Image *img) {
             Image* fixa = new Image(img->width(),img->height());
+
             for (int i = 0; i < img->height(); i++) {
                 for (int j = 0; j < img->width(); j++) {
-                    int himg = i+y;
-                    int wimg = j+x;
+
+                    int himg = i + y;
+                    int wimg = j + x;
+                    // verify if the pixels are in the image
                     if (wimg < img->width() && himg < img->height()) {
                         fixa->at(wimg, himg) = img->at(j, i);
                     }

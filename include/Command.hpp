@@ -26,12 +26,14 @@ namespace prog {
          * @return the image after the command (can be the same pointer or a new one).
          * If a new pointer is returned, the previous one is deleted.
          */
+
         virtual Image *apply(Image *img) = 0;
 
         /**
          *
          * @return string representation of this command, for printing
          */
+
         virtual std::string toString() const;
 
         std::string name() const;

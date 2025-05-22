@@ -11,14 +11,15 @@ namespace prog {
         scaleup::~scaleup() {};
 
         Image *scaleup::apply(Image *img) {
-            Image* ans = new Image(img->width() * x, img->height() * y);
+            Image* ans = new Image(img->width() * x, img->height() * y); // creates a new image with the desired dimensions
 
-            for (int i = 0; i < img->height(); ++i) {
-                for (int j = 0; j < img->width(); ++j) {
+            for (int i = 0; i < img->height(); i++) {
+                for (int j = 0; j < img->width(); j++) {
 
-                    for (int dy = 0; dy < y; ++dy) {
-                        for (int dx = 0; dx < x; ++dx) {
-                            ans->at(j * x + dx, i * y + dy) = img->at(j, i);
+                  // draw a rectangle of one pixel dx by dy
+                    for (int dy = 0; dy < y; dy++) {
+                        for (int dx = 0; dx < x; dx++) {
+                            ans->at(j * x + dx, i * y + dy) = img->at(j, i); // change the color
                         }
                     }
 

@@ -1,6 +1,3 @@
-//
-// Created by luislima on 5/16/25.
-//
 #include "Command.hpp"
 #include "Color.hpp"
 #include "Image.hpp"
@@ -13,6 +10,7 @@ namespace prog {
             add(std::string filename,Color c1,int x,int y);
 
             ~add();
+
             /**
              * Adds pixels from another image stored in a PNG file.
              * Copies pixels from filename, except those matching the “neutral” color (r, g, b),

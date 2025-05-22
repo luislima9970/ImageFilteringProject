@@ -1,7 +1,3 @@
-//
-// Created by luislima on 5/15/25.
-//
-
 #ifndef INVERT_H
 #define INVERT_H
 #include "Command.hpp"

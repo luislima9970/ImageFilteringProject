@@ -1,7 +1,3 @@
-//
-// Created by JBispo on 05/04/2025.
-//
-
 #include "Image.hpp"
 #include "Color.hpp"
 #include "Command/invert.h"
@@ -19,11 +15,12 @@ namespace prog {
 
         Image *invert::apply(Image *img) {
 
-            for (int i = 0;i<img->height();i++) {
-                for (int j=0;j<img->width();j++) {
-                    img->at(j,i).red() = 255-img->at(j,i).red();
-                    img->at(j,i).green() = 255-img->at(j,i).green();
-                    img->at(j,i).blue() = 255-img->at(j,i).blue();
+            for (int i = 0; i < img->height(); i++) {
+                for (int j = 0; j < img->width(); j++) {
+                  // invert the colors
+                    img->at(j,i).red() = 255 - img->at(j,i).red();
+                    img->at(j,i).green() = 255 - img->at(j,i).green();
+                    img->at(j,i).blue() = 255 - img->at(j,i).blue();
                 }
             }
 

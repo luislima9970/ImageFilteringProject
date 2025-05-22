@@ -1,6 +1,3 @@
-//
-// Created by luislima on 5/15/25.
-//
 #include "Image.hpp"
 #include "Color.hpp"
 #include "Command/fill.h"
@@ -17,8 +14,10 @@ namespace prog {
         fill::~fill() {};
 
         Image *fill::apply(Image *img) {
+
             for (int i = 0; i < img->height(); i++) {
                 for (int j = 0; j < img->width(); j++) {
+                    // checks if the coordinates are within the desired rectangle
                     if ((x <= j && j < x + w) && (y <= i && i < y + h)) {
                         img->at(j, i) = c1;
                     }

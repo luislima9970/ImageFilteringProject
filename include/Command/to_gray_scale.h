@@ -1,7 +1,3 @@
-//
-// Created by luislima on 5/15/25.
-//
-
 #ifndef TO_GRAY_SCALE_H
 #define TO_GRAY_SCALE_H
 
@@ -15,6 +11,7 @@ namespace prog {
             to_gray_scale();
 
             ~to_gray_scale();
+
             /**
              * Converts the image to grayscale.
              * Transforms each pixel (r,g,b) to (v,v,v), where v = (r+g+b)/3 using integer division.
@@ -22,6 +19,7 @@ namespace prog {
              * @param img Pointer to the input image to be processed.
              * @return Pointer to the processed grayscale image.
              */
+
             Image *apply(Image *img) override;
 
         };

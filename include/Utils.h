@@ -14,6 +14,7 @@ namespace prog {
      * @param string the name of the folder
      * @return true if the folder with the name already existed, or could be created, false otherwise
      */
+
     bool mkdir(const std::string &string);
 
     /**
@@ -22,6 +23,7 @@ namespace prog {
      * @param string name of the folder with the files to delete
      * @return true if files could be successfully deleted, false otherwise
      */
+
     bool delete_files(const std::string &string);
 }
 

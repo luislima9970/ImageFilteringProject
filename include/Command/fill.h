@@ -14,6 +14,7 @@ namespace prog {
             fill(int x,int y,int w,int h,Color c1);
 
             ~fill();
+
             /**
              * Fills a rectangular area of the image with the color (r, g, b).
              * The rectangle is defined by the top-left corner (x, y), width w, and height h.

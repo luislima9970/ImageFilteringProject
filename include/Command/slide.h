@@ -1,7 +1,3 @@
-//
-// Created by luislima on 5/16/25.
-//
-
 #ifndef SLIDE_H
 #define SLIDE_H
 #include "Command.hpp"
@@ -14,6 +10,7 @@ namespace prog {
             slide(int x,int y);
 
             ~slide();
+
             /**
              * Slides pixels by (x, y), wrapping around to next available positions instead of discarding.
              * Pixels wrap within the image bounds horizontally and vertically.

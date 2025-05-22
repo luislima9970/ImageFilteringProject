@@ -4,9 +4,9 @@ namespace prog {
     Image::Image(int w, int h, const Color &fill) {
     this -> w = w;
     this -> h = h;
-        imagem.resize(h);
-        for (int i = 0;i<h;i++) {
-            imagem[i].resize(w,fill);
+        imagem.resize(h); // resize the outer vector (rows) to match the height
+        for (int i = 0;i < h; i++) {
+            imagem[i].resize(w,fill); // resize the row to match the width and fill it with the given color
         }
 
     }

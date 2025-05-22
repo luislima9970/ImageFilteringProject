@@ -14,10 +14,10 @@ namespace prog {
 
         Image *rotate_right::apply(Image *img) {
 
-            Image* nova = new Image(img->height(), img->width());
+            Image* nova = new Image(img->height(), img->width()); // creates a new image with the desired dimensions
             for (int y = 0; y < nova->height(); y++) {
                 for (int x = 0; x < nova->width(); x++) {
-                    nova->at(x, y) = img->at(y, img->height() - 1 - x);
+                    nova->at(x, y) = img->at(y, img->height() - 1 - x); // rotate the pixels to the right
                 }
             }
             delete img;

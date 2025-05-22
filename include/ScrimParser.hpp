@@ -18,6 +18,7 @@ namespace prog {
          * @param input
          * @return a **new** ImagePipeline built from the script defined in the input stream
          */
+
         Scrim *parseScrim(std::istream &input);
 
         /**
@@ -26,6 +27,7 @@ namespace prog {
          * @param filename
          * @return a **new** ImagePipeline built from the script defined in the given file
          */
+
         Scrim *parseScrim(const std::string &filename);
 
         Command *parse_command(std::string command_name, std::istream &istream);

@@ -1,7 +1,3 @@
-//
-// Created by luislima on 5/17/25.
-//
-
 #ifndef RESIZE_H
 #define RESIZE_H
 #include "Command.hpp"
@@ -15,6 +11,7 @@ namespace prog {
             resize(int x,int y,int w,int h);
 
             ~resize();
+
             /**
              * Resizes the image to the rectangle defined by top-left corner (x, y), width w, and height h.
              * The image is not scaled; pixels outside the current bounds are filled with the fill color.
@@ -24,8 +21,6 @@ namespace prog {
              */
 
             Image *apply(Image *img) override;
-
-
 
         private:
             int x,y,w,h;

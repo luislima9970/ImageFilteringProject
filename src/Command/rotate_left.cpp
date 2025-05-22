@@ -13,11 +13,11 @@ namespace prog {
         rotate_left::~rotate_left() {};
 
         Image *rotate_left::apply(Image *img) {
-            //nova sera a imagem a dar return
-            Image* nova = new Image(img->height(), img->width());
+
+            Image* nova = new Image(img->height(), img->width()); // creates a new image with the desired dimensions
             for (int y = 0; y < nova->height(); y++) {
                 for (int x = 0; x < nova->width(); x++) {
-                    nova->at(x, y) = img->at(img->width() - 1 - y, x);
+                    nova->at(x, y) = img->at(img->width() - 1 - y, x); // rotate the pixels to the left
                 }
             }
             delete img;

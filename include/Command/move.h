@@ -1,7 +1,3 @@
-//
-// Created by luislima on 5/16/25.
-//
-
 #ifndef MOVE_H
 #define MOVE_H
 #include "Command.hpp"

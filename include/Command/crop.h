@@ -14,6 +14,7 @@ namespace prog {
             crop(int x,int y,int w,int h);
 
             ~crop();
+
             /**
              * Crops the image to the rectangle defined by top-left corner (x, y), width w, and height h.
              * Pixels outside the image bounds are ignored.

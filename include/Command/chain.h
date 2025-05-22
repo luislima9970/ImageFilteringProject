@@ -19,13 +19,15 @@ namespace prog {
             /**
             * Applies the chain of commands to the given image.
             *
-            * This version of apply starts with an empty list of previously visited scrims,
+            * This version of apply starts with an empty vector of previously visited scrims,
             * preventing infinite recursion by tracking scrims that have already been applied.
             *
             * @param img Pointer to the input Image to apply the chain commands on.
             * @return Pointer to the resulting Image after applying all commands.
             */
+
             Image *apply(Image *img) override;
+
             /**
              * Applies the chain of commands to the given image while tracking previously visited scrims.
              *
@@ -37,6 +39,7 @@ namespace prog {
              * @param scrims Vector of scrim names that have already been processed to prevent cycles.
              * @return Pointer to the resulting Image after applying all commands in the chain.
              */
+
             Image *apply(Image *img, std::vector<std::string> scrims);
 
         private:

@@ -9,7 +9,7 @@ namespace prog {
     }
 
     Color::Color(const Color &other) {
-        r = other.r;g= other.g; b = other.b;
+        r = other.r; g= other.g; b = other.b;
     }
 
     Color::Color(rgb_value red, rgb_value green, rgb_value blue) {
