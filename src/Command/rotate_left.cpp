@@ -14,7 +14,7 @@ namespace prog {
 
         Image *rotate_left::apply(Image *img) {
             //nova sera a imagem a dar return
-            Image* nova = new Image(img->height(), img->width()); // ao rodar a imagem a altura troca com a largura
+            Image* nova = new Image(img->height(), img->width());
             for (int y = 0; y < nova->height(); y++) {
                 for (int x = 0; x < nova->width(); x++) {
                     nova->at(x, y) = img->at(img->width() - 1 - y, x);

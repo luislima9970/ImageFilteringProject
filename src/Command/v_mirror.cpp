@@ -17,7 +17,7 @@ namespace prog {
 
                 for (int x=0;x<img->width();x++) {
 
-                    std::swap(img->at(x, y), img->at(x, img->height()-1-y)); //trocar pixel
+                    std::swap(img->at(x, y), img->at(x, img->height()-1-y));
                 }
             }
 

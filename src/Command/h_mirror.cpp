@@ -15,9 +15,9 @@ namespace prog {
 
             for (int y = 0;y<img->height();y++) {
 
-                for (int x=0;x<img->width()/2;x++) { // metade da largura para nao trocar duas vezes e voltar ao mesmo
+                for (int x=0;x<img->width()/2;x++) {
 
-                    std::swap(img->at(x, y), img->at(img->width() - 1 - x, y)); //trocar pixel
+                    std::swap(img->at(x, y), img->at(img->width() - 1 - x, y));
                 }
             }
 

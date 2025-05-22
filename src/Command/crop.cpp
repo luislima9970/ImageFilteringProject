@@ -13,8 +13,8 @@ namespace prog {
         Image *crop::apply(Image *img) {
 
             Image* ans = new Image(w,h);
-            for (int i = 0; i < h; i++) { // linhas (i)
-                for (int j = 0; j < w; j++) { // colunas (j)
+            for (int i = 0; i < h; i++) {
+                for (int j = 0; j < w; j++) {
                     ans->at(j, i) = img->at(x+j, y+i);
 
                 }

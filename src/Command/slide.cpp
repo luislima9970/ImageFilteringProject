@@ -14,9 +14,9 @@ namespace prog {
         slide::~slide() {};
 
         Image *slide::apply(Image *img) {
-            Image* fixa = new Image(*img); // copia de img
-            for (int i=0;i<img->height();i++) { // linha (i)
-                for (int j=0;j<img->width();j++) { // coluna (j)
+            Image* fixa = new Image(*img);
+            for (int i=0;i<img->height();i++) {
+                for (int j=0;j<img->width();j++) {
                    img->at(j, i) = fixa->at((j + x) % img->width(), (i + y) % img->height());;
                 }
             }

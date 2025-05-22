@@ -11,9 +11,9 @@ namespace prog {
 
         Image *resize::apply(Image *img) {
             Image* ans = new Image(w,h);
-            for (int i = 0; i < h; i++) { // linhas (i)
-                for (int j = 0; j < w; j++) { // colunas (j)
-                    // verifica se esta dentro dos limites de img, caso contrario deixa a cor fill
+            for (int i = 0; i < h; i++) {
+                for (int j = 0; j < w; j++) {
+
                    if(x+j<img->width()&&y+i<img->height()) ans->at(j,i)= img->at(x+j, y+i);
 
                 }
