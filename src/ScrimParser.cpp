@@ -95,7 +95,7 @@ namespace prog {
             return new command::Open(filename);
         }
 
-        // TODO: implement cases for the new commands
+
         if (command_name == "invert") {
             return new command::invert();
         }

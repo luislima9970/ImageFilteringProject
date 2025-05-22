@@ -7,7 +7,6 @@
 namespace prog {
     class Image {
     private:
-		// TODO: define private fields for image state
         std::vector<std::vector<Color>> imagem; // matriz de Cor vai dar uma imagem pixel[0][0] vai dar o canto superior direito
         int w;int h;
 	public:
